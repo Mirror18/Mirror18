@@ -22,7 +22,7 @@
 
 | FIELD | VALUE |
 | :-- | :-- |
-| **CODENAME** | `MIRROR18` — 半吊子闯世界 |
+| **CODENAME** | `MIRROR18` — 六爻卦起，知而不避 |
 | **ROLE** | 后端架构 · 全栈交付 · Agent 基础设施 |
 | **STATE** | 在 DeepSeek Harness 上构建插件、MCP 网关与多 agent 编排 |
 | **QUEUE** | 把本机实践沉淀成可迁移的文档资产；内容创作知识库（KCS）成体系 |
