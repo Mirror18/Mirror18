@@ -59,7 +59,7 @@
   </g>
   <rect x="0" y="0" width="1280" height="3" fill="url(#rule)"/>
 
-  <text x="72" y="64" class="mono" font-size="13" letter-spacing="3" fill="#6E80A3">SYS://OPERATOR_PROFILE&#160;&#160;&#183;&#160;&#160;NODE: DSH&#160;&#160;&#183;&#160;&#160;BUILD 2026.11</text>
+  <text x="72" y="64" class="mono" font-size="13" letter-spacing="3" fill="#6E80A3">SYS://OPERATOR_PROFILE&#160;&#160;&#183;&#160;&#160;NODE: AICODING L0-L5&#160;&#160;&#183;&#160;&#160;BUILD 2026.12</text>
   <text x="1208" y="64" class="mono" font-size="13" letter-spacing="2" text-anchor="end" fill="#39FF14">&#9679; ONLINE</text>
 
   <!-- glitch title -->
@@ -71,7 +71,7 @@
     <text x="82" y="212" class="hero" font-size="98" letter-spacing="6" fill="#00F0FF" fill-opacity="0.85">MIRROR18</text>
   </g>
 
-  <text x="74" y="258" class="mono" font-size="18" letter-spacing="3" fill="#8FA3C4">BACKEND &#215; MINI-PROGRAM &#215; AGENT INFRASTRUCTURE</text>
+  <text x="74" y="258" class="mono" font-size="18" letter-spacing="3" fill="#8FA3C4">BACKEND &#215; AGENT INFRASTRUCTURE &#215; FULL-STACK DELIVERY</text>
 
   <text x="74" y="310" class="mono" font-size="13" letter-spacing="2" fill="#00F0FF" fill-opacity="0.85">JAVA</text>
   <text x="132" y="310" class="mono" font-size="13" fill="#3A4A66">/</text>
